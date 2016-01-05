@@ -16,6 +16,8 @@ We have a [configuration bundle for Slic3r](https://github.com/TheLab-ms/3d-prin
  * [Slic3r Download](http://slic3r.org/download) for Linux, Mac, and Windows
  * [Our Slic3r configuration bundle](https://github.com/TheLab-ms/3d-printing/blob/master/Slic3r_config_bundle.ini)
 
+Slic3r is in the package repositories of many Linux distributions.  The latest version is currently in the Ubuntu 15.10 "Universe" repository.  If you are going to install through your package manager, make sure you are actually getting the latest version.  A lot of important bugs have been fixed in the last few releases.
+
 ## **STEP THREE**: Print your gcode using Octoprint
 
-We currently have two FlashForge Creator Pro 3D Printers.  The one on the left is [badger1](https://badger1/), and the one on the right is [badger2](https://badger2).
+We currently have two FlashForge Creator Pro 3D Printers.  The one on the left is [badger1](https://badger1.thelab.ms/), and the one on the right is [badger2](https://badger2.thelab.ms/).
