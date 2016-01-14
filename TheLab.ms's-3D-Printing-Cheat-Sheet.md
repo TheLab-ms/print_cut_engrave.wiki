@@ -14,6 +14,7 @@ Some simple models to try for your first 3D print:
 We have a [configuration bundle for Slic3r](https://github.com/TheLab-ms/3d-printing/blob/master/Slic3r_config_bundle.ini) that is all set up for use with our FlashForge Creator Pro printers.  Just import our config bundle, "add" your STL file to Slic3r's build plate, and hit the "export gcode" button.
 
  * [Slic3r Download](http://slic3r.org/download) for Linux, Mac, and Windows
+      * [Getting Slic3r](http://manual.slic3r.org/getting-slic3r/getting-slic3r) from the Slic3r manual
  * [Our Slic3r configuration bundle](https://github.com/TheLab-ms/3d-printing/blob/master/Slic3r_config_bundle.ini)
 
 Slic3r is in the package repositories of many Linux distributions.  The latest version is currently in the Ubuntu 15.10 "Universe" repository.  If you are going to install through your package manager, make sure you are actually getting the latest version.  A lot of important bugs have been fixed in the last few releases.
