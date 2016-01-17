@@ -11,7 +11,11 @@ Some simple models to try for your first 3D print:
 
 ## **STEP TWO**: Slice your STL file
 
-We have a [configuration bundle for Slic3r](https://github.com/TheLab-ms/3d-printing/blob/master/Slic3r_config_bundle.ini) that is all set up for use with our FlashForge Creator Pro printers.  Just import our config bundle, "add" your STL file to Slic3r's build plate, and hit the "export gcode" button.
+We have a [configuration bundle for Slic3r](https://github.com/TheLab-ms/3d-printing/blob/master/Slic3r_config_bundle.ini) that is all set up for use with our FlashForge Creator Pro printers.  
+
+Don't go through Slic3r's configuration wizard.  Just cancel it.  You'll want to hit "File->Load Config Bundle" to import our config bundle.  You'll only need to do this part once.
+
+From this point, all you need to do is "add" your STL file to Slic3r's build plate, and hit the "export gcode" button.
 
  * [Slic3r Download](http://slic3r.org/download) for Linux, Mac, and Windows
       * [Getting Slic3r](http://manual.slic3r.org/getting-slic3r/getting-slic3r) from the Slic3r manual
