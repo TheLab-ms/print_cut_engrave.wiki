@@ -28,3 +28,6 @@ Slic3r is in the package repositories of many Linux distributions.  The latest v
 ## **STEP THREE**: Print your gcode using Octoprint
 
 We currently have two FlashForge Creator Pro 3D Printers.  The one on the left is [badger1](https://badger1.thelab.lan/), and the one on the right is [badger2](https://badger2.thelab.lan/).
+
+ * badger1 [10.220.4.30:5000](http://10.220.4.30:5000)
+ * badger2 [10.220.4.30:5001](http://10.220.4.30:5001)
