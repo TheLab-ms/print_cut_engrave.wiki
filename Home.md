@@ -6,4 +6,6 @@ Welcome to TheLab.ms's 3D printing, vinyl cutting, and laser cutting wiki!
 
 ## Laser Cutting and Engraving
 
+ * [[Cutting Rubber Stamps]]
+
 ## Vinyl Cutting
