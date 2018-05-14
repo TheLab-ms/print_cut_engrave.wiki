@@ -22,7 +22,7 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
 5. Set the stroke of the circle to red and .01mm, remove the fill.
 
 **Save Your Art for RDWorks**
-1. File > Save As
+1. File > Save As > .DXF
 2. A dialog box will pop up. Do this:
 
      * Uncheck "use ROBO-Master type of spline output."
@@ -37,6 +37,7 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
 * Most lasercutter setups use .01mm as the "standard" size for width. While this isn't always EXACTLY true, it's a good starting point; you can adjust your art as you see fit.
 * Most lasercutter programs use colors to differentiate between commands items are given. E.G., Blue = an engraved area, Red = an area to be cut out
 * RDWorks can import .DXF and .AI files. Inkscape can export .DXF files, not .AI files. Do the math.
+* BONUS FACT! .DXF = Drawing Exchange Format and is a file format used by plotters etc. Some users report derpiness when going from Inkscape to DXF to RDWorks, so always check yourself before you wreck yourself.
 
 ### **Import Into RDWorks and Set Settings**
 
