@@ -38,7 +38,7 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
 * Most lasercutter programs use colors to differentiate between commands items are given. E.G., Blue = an engraved area, Red = an area to be cut out
 * RDWorks can import .DXF and .AI files. Inkscape can export .DXF files, not .AI files. Do the math.
 
-### **Import Into RDWorks**
+### **Import Into RDWorks and Set Settings**
 
 1. File > Import
 2. "HEY MY FILE DOESN'T LOOK RIGHT!"
@@ -49,4 +49,37 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
      * SCAN, 50 power, speed 150. "Scan" means the laser isn't trying to cut through, it's going over the surface of an item, firing off at possibly different intensities.
 5. RED Layer settings:
      * CUT, 85 power, speed 15. "Cut: means the laser is traveling along a single path. You don't have to necessarily be trying to cut through a material, but can also outline text, or create perforations.
+6. Move your art to economize material and space.
+     1. Select ALL of your art.
+     2. Click "Transform"
+     3. Type in 685 for H and 487 for W.
+     4. Make sure "Relative Position" is unchecked, and check the bottom left box.
+     5. Click "Apply": This moves your art to the bottom corner of the lasercutter position so you can not cut through the middle of your material like a dingus.
 
+### OMG CAN I PLEASE BURNINATE SOMETHING ALREADY
+1. Save your file first, you've done a lot of work!
+2. No seriously save your file. 
+3. Eyeball the cutter:
+   * Are there any signs or notices? (This includes Slack channels!)
+   * Is there excess material on the bed or in the cutter?
+   * Does everything look **_clean_** and plugged in?
+3. Get your material and put it in the lasercutter, aligning it with the bottom left-hand corner.
+4. Main Screen Turn On: Power up the machine and wait for it to go through it's bootup. If it makes any super-loud noises, or otherwise seems in a bad way, turn it off and contact Leadership ASAP.
+5. Use the little arrows to move the laser head over your material.
+6. Use the little white box to focus the laser: it should slide between your material and the head firmly, with no wiggle room.
+7. Back at your computer: Click "Download" to download your file to Trogdor. Wait for Success!
+8. Back at the cutter: Press FRAME. This ensures your design is where it should be, and won't go off the edge of your material. If it's not, go back a few steps and see what's up.
+9. Shut the lid.
+10. Press START.
+11. _**MONITOR. YOUR. CUT.**_
+12. _Seriously, monitor it. You go out for some food and leave that machine running for an hour? You will quickly find yourself without membership at the Lab._
+
+### DING FRIES R DONE!
+
+If everything went well, the machine will beep a few times and the laser head will move off to the side. Open the lid and inspect your cut. It should fall out of place and boom! Your first project is done.
+
+A few tips:
+* Take. Notes. You can only have one file open in RDWorks at a time, making it difficult to compare settings. Make notes as to what settings work right for you on your materials.
+* Utilize the Parameter Library: Did you find your perfect setting for cutting out hoodygooders? Save the settings in the Parameter Library in RDWorks for later. It's super-handy.
+* Test test test. Don't fire up that giant project without testing settings first. The laser doesn't need to run for 3 hours for you to discover you hate the settings you chose. Test small first.
+* When in doubt, ask. #print_cut_engrave exists for a reason in Slack. To HELP YOU! Join it, and ask away. Your fellow members love to help.
