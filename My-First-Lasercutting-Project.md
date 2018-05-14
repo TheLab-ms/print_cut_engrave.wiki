@@ -1,4 +1,4 @@
-This simple project will help you to create a lasercut tag in Inkscape and cut it out in RDWorks.
+This simple project will help you to create a lasercut tag in Inkscape and cut it out in RDWorks using a 3mm thick piece of MDF.
 
 ### Build Your Thing In Inkscape
 
@@ -12,6 +12,7 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
 2. Press F4 to bring up the rectangle tool options.
 3. Enter in a RY of 4mm. This will round your rectangle's corners.
 4. Set the stroke of the box red and to .01mm, remove the fill.
+5. Select rectangle and choose: Path > Object to Path
 
 **Make the Tag Hole**
 1. Select the circle tool.
@@ -37,6 +38,15 @@ This simple project will help you to create a lasercut tag in Inkscape and cut i
 * Most lasercutter programs use colors to differentiate between commands items are given. E.G., Blue = an engraved area, Red = an area to be cut out
 * RDWorks can import .DXF and .AI files. Inkscape can export .DXF files, not .AI files. Do the math.
 
-### **Set Up RDWorks**
+### **Import Into RDWorks**
 
-1. 
+1. File > Import
+2. "HEY MY FILE DOESN'T LOOK RIGHT!"
+3. Adjust settings. For this project: 
+     * Everything in the BLUE layer will be engraved.
+     * Everything in the RED layer will be cut. 
+4. BLUE Layer settings:
+     * SCAN, 50 power, speed 150. "Scan" means the laser isn't trying to cut through, it's going over the surface of an item, firing off at possibly different intensities.
+5. RED Layer settings:
+     * CUT, 85 power, speed 15. "Cut: means the laser is traveling along a single path. You don't have to necessarily be trying to cut through a material, but can also outline text, or create perforations.
+
