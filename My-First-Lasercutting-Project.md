@@ -1,4 +1,4 @@
-This simple project will help you to create a lasercut tag in Inkscape and cut it out in RDWorks using a 3mm thick piece of MDF.
+<img align="right" src="https://i.imgur.com/bwWCPvPm.jpg">This simple project will help you to create a lasercut tag in Inkscape and cut it out in RDWorks using a 3mm thick piece of MDF.
 
 ### Build Your Thing In Inkscape
 
